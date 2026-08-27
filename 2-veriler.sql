@@ -2,9 +2,9 @@ SELECT * FROM Adresler;
 SELECT * FROM Calisanlar;
 SELECT * FROM Depolar;
 SELECT * FROM Iadeler;
-SELECT * FROM Kargolar; -
+SELECT * FROM Kargolar; 
 SELECT * FROM Kategoriler;
-SELECT * FROM Kuponlar; -
+SELECT * FROM Kuponlar; 
 SELECT * FROM Musteriler;
 SELECT * FROM SiparisDetaylari;
 SELECT * FROM Siparisler;

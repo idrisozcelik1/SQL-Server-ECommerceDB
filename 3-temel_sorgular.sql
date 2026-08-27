@@ -1,5 +1,4 @@
 
-
 SELECT * FROM Adresler;
 SELECT * FROM Calisanlar;
 SELECT * FROM Depolar;
